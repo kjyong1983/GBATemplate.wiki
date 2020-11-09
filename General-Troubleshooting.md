@@ -1,4 +1,4 @@
-Error: undefined reference ...
+Problem: undefined reference ...
 
 Creating master header: all_gfx.h
 main.c
@@ -14,4 +14,4 @@ collect2.exe: error: ld returned 1 exit status
 make[1]: *** [C:\tonccode/tonc_rules:42: /c/Projects/GBATemplate/GBATemplate.elf] Error 1
 make: *** [Makefile:157: build] Error 2
 
-re-make `libtonc.a` in <`PATH-TO-TONCCODE`>/tonclib.
+Solution: re-make `libtonc.a` in <`PATH-TO-TONCCODE`>/tonclib.
